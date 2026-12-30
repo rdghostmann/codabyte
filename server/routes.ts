@@ -2025,7 +2025,7 @@ apiRouter.post('/developer/portfolio', ...developerGuard, (req: AuthedRequest, r
   let slug = d.slug ? slugify(d.slug) : slugify(d.title);
   if (db.prepare('SELECT id FROM developer_portfolios WHERE slug = ?').get(slug)) slug = `${slug}-${id.slice(-4)}`;
 
-  // Official NovaByte-linked entries require admin moderation before public display
+  // Official CodaByte-linked entries require admin moderation before public display
   const visibility = d.official_project_id && d.visibility === 'public' ? 'pending_review' : d.visibility;
 
   db.prepare(`

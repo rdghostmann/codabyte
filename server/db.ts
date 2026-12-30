@@ -2,7 +2,7 @@ import Database from 'better-sqlite3';
 import path from 'path';
 import crypto from 'crypto';
 
-const dbPath = path.resolve(process.cwd(), 'novabyte.db');
+const dbPath = path.resolve(process.cwd(), 'CodaByte.db');
 export const db = new Database(dbPath);
 
 db.pragma('journal_mode = WAL');
@@ -176,7 +176,7 @@ export function initializeDatabase(): void {
       id TEXT PRIMARY KEY,
       project_id TEXT NOT NULL REFERENCES projects(id) ON DELETE CASCADE,
       author_id TEXT REFERENCES users(id) ON DELETE SET NULL,
-      author_name TEXT NOT NULL DEFAULT 'NovaByte Engineering',
+      author_name TEXT NOT NULL DEFAULT 'CodaByte Engineering',
       title TEXT NOT NULL,
       summary TEXT NOT NULL,
       challenges_blockers TEXT DEFAULT '',
@@ -322,15 +322,15 @@ export function initializeDatabase(): void {
 
     CREATE TABLE IF NOT EXISTS site_settings (
       id INTEGER PRIMARY KEY CHECK(id = 1),
-      company_name TEXT NOT NULL DEFAULT 'NovaByte Technologies',
+      company_name TEXT NOT NULL DEFAULT 'CodaByte Technologies',
       tagline TEXT NOT NULL DEFAULT 'BUILD. SECURE. INNOVATE. EMPOWER.',
       positioning TEXT NOT NULL DEFAULT 'We build, secure, and teach powerful digital solutions for individuals, startups, and growing businesses.',
-      description TEXT NOT NULL DEFAULT 'NovaByte Technologies engineers production web platforms, Python automation systems, cybersecurity resilience, and practical software education.',
-      email TEXT NOT NULL DEFAULT 'contact.novabytetechinc@gmail.com',
+      description TEXT NOT NULL DEFAULT 'CodaByte Technologies engineers production web platforms, Python automation systems, cybersecurity resilience, and practical software education.',
+      email TEXT NOT NULL DEFAULT 'contact.CodaBytetechinc@gmail.com',
       whatsapp TEXT NOT NULL DEFAULT '+2347044653542',
       address TEXT DEFAULT 'Lagos & Remote Engineering Hub',
       social_links_json TEXT DEFAULT '{}',
-      seo_title TEXT NOT NULL DEFAULT 'NovaByte Technologies — Build. Secure. Innovate. Empower.',
+      seo_title TEXT NOT NULL DEFAULT 'CodaByte Technologies — Build. Secure. Innovate. Empower.',
       seo_description TEXT NOT NULL DEFAULT 'Web development, Python automation, cybersecurity solutions, and technology training.',
       hero_headline TEXT NOT NULL DEFAULT 'Engineering Digital Solutions That Move Businesses Forward.',
       hero_subtext TEXT NOT NULL DEFAULT 'From intelligent software and high-performing websites to cybersecurity and technology education, we help individuals and businesses turn ambitious ideas into powerful digital solutions.',
@@ -380,9 +380,9 @@ function seedInitialData(): void {
     db.prepare(`
       INSERT INTO site_settings (id, social_links_json) VALUES (1, ?)
     `).run(JSON.stringify({
-      github: 'https://github.com/novabytetech',
-      linkedin: 'https://linkedin.com/company/novabytetech',
-      twitter: 'https://x.com/novabytetech',
+      github: 'https://github.com/CodaBytetech',
+      linkedin: 'https://linkedin.com/company/CodaBytetech',
+      twitter: 'https://x.com/CodaBytetech',
     }));
   }
 
@@ -557,9 +557,9 @@ function seedInitialData(): void {
       'Chinedu Okafor (Demo Profile)',
       'Principal Systems & Web Architect',
       'Demonstration profile: Leads full-stack platform architecture, TypeScript APIs, and distributed cloud deployments.',
-      'Illustrative engineering profile showing how NovaByte team members present their technical expertise, project history, and open-source work.',
+      'Illustrative engineering profile showing how CodaByte team members present their technical expertise, project history, and open-source work.',
       'Lagos, Nigeria',
-      'contact.novabytetechinc@gmail.com',
+      'contact.CodaBytetechinc@gmail.com',
       '/src/assets/images/team_portrait_1_1795685850490.jpg',
       '/src/assets/images/hero_architecture_1795685835340.jpg',
       'Available for Architecture Reviews',
@@ -572,7 +572,7 @@ function seedInitialData(): void {
       JSON.stringify(['Distributed Systems', 'Developer Tooling', 'EdTech']),
       JSON.stringify(['Technical Writing', 'Chess', 'Open Source']),
       JSON.stringify({ github: 'https://github.com', linkedin: 'https://linkedin.com' }),
-      JSON.stringify({ portfolio: 'https://novabytetech.example' }),
+      JSON.stringify({ portfolio: 'https://CodaBytetech.example' }),
       1
     );
 
@@ -582,9 +582,9 @@ function seedInitialData(): void {
       'Amara Nwosu (Demo Profile)',
       'Lead Cybersecurity & Python Engineer',
       'Demonstration profile: Specializes in application security assessments, Python automation pipelines, and RBAC governance.',
-      'Illustrative engineering profile demonstrating security leadership, threat modeling, and automated compliance tooling inside the NovaByte ecosystem.',
+      'Illustrative engineering profile demonstrating security leadership, threat modeling, and automated compliance tooling inside the CodaByte ecosystem.',
       'Abuja / Remote',
-      'contact.novabytetechinc@gmail.com',
+      'contact.CodaBytetechinc@gmail.com',
       '/src/assets/images/team_portrait_2_1795685850600.jpg',
       '/src/assets/images/insight_security_1795685839322.jpg',
       'Leading Security Audits',
@@ -618,7 +618,7 @@ function seedInitialData(): void {
       'aegis-security-operations-portal',
       'Aegis Enterprise Security Portal (Demo Showcase)',
       'Demonstration case study: Unified cloud posture monitoring, role-based audit reporting, and automated vulnerability triage dashboard.',
-      'An illustrative enterprise cybersecurity operations platform demonstrating NovaByte’s capability in building high-density analytical interfaces backed by strict server-side access controls.',
+      'An illustrative enterprise cybersecurity operations platform demonstrating CodaByte’s capability in building high-density analytical interfaces backed by strict server-side access controls.',
       'Provide security teams and executive stakeholders with verifiable compliance posture, alert triage workflows, and immutable audit trails.',
       'Organizations managing multi-cloud environments struggled with fragmented spreadsheets and delayed visibility into critical configuration drift.',
       'Engineered a centralized web console with automated Python ingestion workers, normalized asset inventories, and role-scoped stakeholder views.',
@@ -644,7 +644,7 @@ function seedInitialData(): void {
       'pyflow-enterprise-automation-engine',
       'PyFlow Data & Workflow Engine (Demo Showcase)',
       'Demonstration case study: Deterministic Python workflow orchestration and automated invoice reconciliation platform for growing operations.',
-      'An illustrative business process automation platform showcasing how NovaByte eliminates repetitive manual data entry with resilient Python pipelines.',
+      'An illustrative business process automation platform showcasing how CodaByte eliminates repetitive manual data entry with resilient Python pipelines.',
       'Standardize cross-system ingestion, schema validation, and exception alerting across finance and operations teams.',
       'Manual CSV exports and human reconciliation across ERP and billing tools introduced delays and recurring formatting discrepancies.',
       'Designed an event-driven Python pipeline with visual DAG monitoring, idempotent job retries, and clear human-in-the-loop exception queues.',
@@ -667,7 +667,7 @@ function seedInitialData(): void {
 
     insertProj.run(
       'proj_demo_3',
-      'novabyte-engineering-fellowship-lms',
+      'CodaByte-engineering-fellowship-lms',
       'Applied Engineering Mentorship Portal (Demo Showcase)',
       'Demonstration case study: Cohort-based Python and full-stack web learning platform with project rubric tracking and code review workflows.',
       'An illustrative technology education platform demonstrating structured cohort progression, mentor feedback loops, and portfolio publishing.',
@@ -675,7 +675,7 @@ function seedInitialData(): void {
       'Self-paced video learners lacked structured accountability, milestone reviews, and real engineering feedback.',
       'Built a milestone-driven cohort portal connecting curriculum checkpoints with mentor review queues and public graduate portfolios.',
       'Architected with TypeScript, Node.js, React, and structured rubric evaluation workflows.',
-      'Demonstration showcase illustrating NovaByte’s commitment to practical software education.',
+      'Demonstration showcase illustrating CodaByte’s commitment to practical software education.',
       'Technology Education',
       'Completed',
       'Cohort Active',
@@ -773,13 +773,13 @@ function seedInitialData(): void {
       'designing-server-side-rbac-for-multi-role-platforms',
       'Designing Server-Side RBAC for Multi-Role Web Platforms',
       'Why hiding UI buttons is never authorization—and how to enforce clean resource-level permissions across admins, developers, and external stakeholders.',
-      `## Beyond Frontend Route Guards\n\nOne of the most common architectural flaws in modern web applications is treating client-side navigation checks as security boundaries. Hiding an administrative tab in React improves user experience, but it does nothing to protect the underlying API.\n\n## Resource-Level Isolation\n\nAt NovaByte Technologies, every multi-role platform separates authentication (who you are) from authorization (which specific project records, milestones, or deliverables you are permitted to access).\n\n\`\`\`typescript\n// Always verify resource ownership on the server\nconst access = db.prepare(\n  'SELECT id, access_level FROM project_investor_access WHERE project_id = ? AND investor_user_id = ? AND status = ?'\n).get(projectId, user.id, 'active');\n\`\`\`\n\n## Key Takeaways\n\n- Enforce role and ownership verification inside every API handler.\n- Maintain immutable audit logs for permission grants and revocations.\n- Keep internal developer notes strictly isolated from external stakeholder views.`,
+      `## Beyond Frontend Route Guards\n\nOne of the most common architectural flaws in modern web applications is treating client-side navigation checks as security boundaries. Hiding an administrative tab in React improves user experience, but it does nothing to protect the underlying API.\n\n## Resource-Level Isolation\n\nAt CodaByte Technologies, every multi-role platform separates authentication (who you are) from authorization (which specific project records, milestones, or deliverables you are permitted to access).\n\n\`\`\`typescript\n// Always verify resource ownership on the server\nconst access = db.prepare(\n  'SELECT id, access_level FROM project_investor_access WHERE project_id = ? AND investor_user_id = ? AND status = ?'\n).get(projectId, user.id, 'active');\n\`\`\`\n\n## Key Takeaways\n\n- Enforce role and ownership verification inside every API handler.\n- Maintain immutable audit logs for permission grants and revocations.\n- Keep internal developer notes strictly isolated from external stakeholder views.`,
       '/src/assets/images/insight_security_1795685839322.jpg',
       'cybersecurity',
       JSON.stringify(['RBAC', 'Security', 'Architecture']),
-      'NovaByte Engineering',
+      'CodaByte Engineering',
       '6 min read',
-      'Designing Server-Side RBAC for Multi-Role Web Platforms | NovaByte',
+      'Designing Server-Side RBAC for Multi-Role Web Platforms | CodaByte',
       'Practical architectural guide to server-side role-based access control and resource isolation.',
       '2026-10-12'
     );
@@ -793,9 +793,9 @@ function seedInitialData(): void {
       '/src/assets/images/project_automation_1795685839125.jpg',
       'python-automation',
       JSON.stringify(['Python', 'Automation', 'Data Pipelines']),
-      'NovaByte Engineering',
+      'CodaByte Engineering',
       '5 min read',
-      'Deterministic Python Pipelines for Business Automation | NovaByte',
+      'Deterministic Python Pipelines for Business Automation | CodaByte',
       'How to build reliable Python automation workflows with validation and auditability.',
       '2026-11-02'
     );
@@ -805,14 +805,14 @@ function seedInitialData(): void {
       'bridging-the-gap-between-coding-tutorials-and-production-systems',
       'Bridging the Gap Between Coding Tutorials and Production Systems',
       'What practical software mentorship focuses on: data modeling, error handling, security basics, and shipping maintainable code.',
-      `## Why Syntax Alone Is Not Engineering\n\nMany aspiring developers master loops and components quickly, yet feel unprepared when asked to architect a real multi-user application.\n\n## The NovaByte Mentorship Approach\n\nPractical technology education requires building complete systems end-to-end: designing schemas, handling edge cases, writing clear documentation, and reviewing code with experienced engineers.`,
+      `## Why Syntax Alone Is Not Engineering\n\nMany aspiring developers master loops and components quickly, yet feel unprepared when asked to architect a real multi-user application.\n\n## The CodaByte Mentorship Approach\n\nPractical technology education requires building complete systems end-to-end: designing schemas, handling edge cases, writing clear documentation, and reviewing code with experienced engineers.`,
       '/src/assets/images/about_engineering_1795685836444.jpg',
       'engineering-education',
       JSON.stringify(['Mentorship', 'Software Engineering', 'Career']),
-      'NovaByte Engineering',
+      'CodaByte Engineering',
       '4 min read',
-      'Bridging Tutorials and Production Engineering | NovaByte',
-      'Practical software engineering mentorship principles at NovaByte Technologies.',
+      'Bridging Tutorials and Production Engineering | CodaByte',
+      'Practical software engineering mentorship principles at CodaByte Technologies.',
       '2026-11-18'
     );
   }
@@ -841,7 +841,7 @@ function seedInitialData(): void {
       'Product Lead (Sample Demonstration)',
       'Example FinTech Startup',
       '/src/assets/images/team_portrait_2_1795685850600.jpg',
-      'Demonstration placeholder: NovaByte approached our web architecture with security-first discipline, delivering clear milestone updates and thoroughly documented APIs.',
+      'Demonstration placeholder: CodaByte approached our web architecture with security-first discipline, delivering clear milestone updates and thoroughly documented APIs.',
       'proj_demo_1',
       2
     );

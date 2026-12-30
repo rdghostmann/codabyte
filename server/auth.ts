@@ -6,7 +6,7 @@ import { db, uid } from './db.ts';
 
 // Ephemeral fallback avoids hardcoding secrets while preserving server-side signing.
 const JWT_SECRET = process.env.SESSION_SECRET || crypto.randomBytes(32).toString('hex');
-export const SESSION_COOKIE_NAME = 'novabyte_session';
+export const SESSION_COOKIE_NAME = 'CodaByte_session';
 
 export type UserRole = 'super_admin' | 'admin' | 'investor' | 'developer' | 'team_member';
 

@@ -16,7 +16,7 @@ export function AboutPage() {
 
   return (
     <PublicLayout settings={settings}>
-      <SeoHead title="About NovaByte Technologies" description={settings?.positioning} />
+      <SeoHead title="About CodaByte Technologies" description={settings?.positioning} />
       <section className="py-16 lg:py-24 bg-white dark:bg-[#071426]">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="space-y-4">
@@ -33,9 +33,9 @@ export function AboutPage() {
           <div className="aspect-[16/9] rounded-2xl overflow-hidden border border-slate-200 dark:border-blue-500/20">
             <SafeMediaImage
               src="/src/assets/images/about_engineering_1795685836444.jpg"
-              alt="NovaByte engineering studio"
+              alt="CodaByte engineering studio"
               className="w-full h-full object-cover"
-              fallbackTitle="NovaByte Technologies"
+              fallbackTitle="CodaByte Technologies"
             />
           </div>
 
@@ -84,7 +84,7 @@ export function ServiceDetailPage() {
 
   return (
     <PublicLayout>
-      <SeoHead title={service ? `${service.title} — NovaByte Technologies` : 'Service — NovaByte'} description={service?.short_description} />
+      <SeoHead title={service ? `${service.title} — CodaByte Technologies` : 'Service — CodaByte'} description={service?.short_description} />
       <section className="py-16 lg:py-20 bg-white dark:bg-[#071426]">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <Link to="/#services" className="inline-flex items-center gap-1.5 text-sm font-medium text-[#2563EB] dark:text-[#60A5FA] mb-8 hover:underline">
@@ -203,7 +203,7 @@ export function ProjectsPage() {
 
   return (
     <PublicLayout>
-      <SeoHead title="Selected Projects — NovaByte Technologies" description="Explore software engineering, Python automation, and cybersecurity case studies." />
+      <SeoHead title="Selected Projects — CodaByte Technologies" description="Explore software engineering, Python automation, and cybersecurity case studies." />
       <section className="py-16 lg:py-20 bg-white dark:bg-[#071426]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
@@ -311,7 +311,7 @@ export function ProjectDetailPage() {
   return (
     <PublicLayout>
       <SeoHead
-        title={project ? `${project.seo_title || project.title} — NovaByte` : 'Project Case Study'}
+        title={project ? `${project.seo_title || project.title} — CodaByte` : 'Project Case Study'}
         description={project?.seo_description || project?.short_description}
       />
       <section className="py-16 lg:py-20 bg-white dark:bg-[#071426]">
@@ -466,7 +466,7 @@ export function ProjectDetailPage() {
 export function ContactPage() {
   return (
     <PublicLayout>
-      <SeoHead title="Contact NovaByte Technologies" description="Start a web development, Python automation, cybersecurity, or training engagement." />
+      <SeoHead title="Contact CodaByte Technologies" description="Start a web development, Python automation, cybersecurity, or training engagement." />
       <section className="py-16 lg:py-20 bg-[#F5F8FC] dark:bg-[#071426]">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12">
           <div className="lg:col-span-5 space-y-6">
@@ -480,8 +480,8 @@ export function ContactPage() {
             <div className="space-y-3 text-sm pt-4 border-t border-slate-200 dark:border-blue-500/15">
               <p>
                 <span className="text-[#526477] dark:text-[#A8B8CC] block text-xs">Email</span>
-                <a href="mailto:contact.novabytetechinc@gmail.com" className="font-medium hover:text-[#2563EB]">
-                  contact.novabytetechinc@gmail.com
+                <a href="mailto:contact.CodaBytetechinc@gmail.com" className="font-medium hover:text-[#2563EB]">
+                  contact.CodaBytetechinc@gmail.com
                 </a>
               </p>
               <p>
@@ -511,7 +511,7 @@ export function LegalPage({ type }: { type: 'privacy' | 'terms' }) {
   const isPrivacy = type === 'privacy';
   return (
     <PublicLayout>
-      <SeoHead title={`${isPrivacy ? 'Privacy Policy' : 'Terms of Service'} — NovaByte Technologies`} />
+      <SeoHead title={`${isPrivacy ? 'Privacy Policy' : 'Terms of Service'} — CodaByte Technologies`} />
       <section className="py-16 lg:py-20 bg-white dark:bg-[#071426]">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <h1 className="font-display text-3xl font-bold">
@@ -519,8 +519,8 @@ export function LegalPage({ type }: { type: 'privacy' | 'terms' }) {
           </h1>
           <p className="text-sm text-[#526477] dark:text-[#A8B8CC] leading-relaxed">
             {isPrivacy
-              ? 'NovaByte Technologies collects contact inquiry details solely to evaluate and respond to prospective engineering, cybersecurity, and training engagements. Authenticated portal sessions use encrypted tokens and strict server-side role isolation.'
-              : 'Access to the NovaByte Technologies Investor and Developer Portals is governed by explicit administrator authorization, confidentiality obligations, and role-based access rules. Demonstration showcase entries on public pages are clearly labeled as illustrative content.'}
+              ? 'CodaByte Technologies collects contact inquiry details solely to evaluate and respond to prospective engineering, cybersecurity, and training engagements. Authenticated portal sessions use encrypted tokens and strict server-side role isolation.'
+              : 'Access to the CodaByte Technologies Investor and Developer Portals is governed by explicit administrator authorization, confidentiality obligations, and role-based access rules. Demonstration showcase entries on public pages are clearly labeled as illustrative content.'}
           </p>
           <Link to="/" className="inline-flex items-center gap-1.5 text-sm font-medium text-[#2563EB] hover:underline">
             <ArrowRight className="w-4 h-4 rotate-180" />

@@ -3,7 +3,7 @@ import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import { ArrowLeft, KeyRound, ShieldCheck, UserPlus } from 'lucide-react';
 import { toast } from 'sonner';
 import { getHomeRouteForRole, useAuth } from '../../context/AuthContext';
-import { NovaByteLogo, SeoHead } from '../../components/shared/Common';
+import { CodaByteLogo, SeoHead } from '../../components/shared/Common';
 
 export function LoginPage() {
   const { user, login, bootstrapAdmin } = useAuth();
@@ -68,12 +68,12 @@ export function LoginPage() {
 
   return (
     <div className="min-h-screen flex flex-col justify-center items-center px-4 py-12 bg-[#F5F8FC] dark:bg-[#071426] text-[#0B1D33] dark:text-white">
-      <SeoHead title="Portal Sign In — NovaByte Technologies" />
+      <SeoHead title="Portal Sign In — CodaByte Technologies" />
 
       <div className="w-full max-w-md space-y-6">
         <div className="flex items-center justify-between">
           <Link to="/">
-            <NovaByteLogo />
+            <CodaByteLogo />
           </Link>
           <Link to="/" className="inline-flex items-center gap-1 text-xs font-medium text-[#526477] dark:text-[#A8B8CC] hover:text-[#2563EB]">
             <ArrowLeft className="w-3.5 h-3.5" />
@@ -93,7 +93,7 @@ export function LoginPage() {
                 </div>
                 <h1 className="font-display text-2xl font-bold">Initialize Super Admin</h1>
                 <p className="text-xs text-[#526477] dark:text-[#A8B8CC] leading-relaxed">
-                  Create the primary Super Admin credential to unlock the NovaByte administration platform, invite developers, and authorize investors.
+                  Create the primary Super Admin credential to unlock the CodaByte administration platform, invite developers, and authorize investors.
                 </p>
               </div>
 
@@ -116,7 +116,7 @@ export function LoginPage() {
                     required
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
-                    placeholder="admin@novabytetech.com"
+                    placeholder="admin@CodaBytetech.com"
                     className="w-full px-3.5 py-2.5 rounded-lg border border-slate-200 dark:border-blue-500/20 bg-[#F5F8FC] dark:bg-[#071426] text-sm focus:outline-none focus:ring-2 focus:ring-[#2563EB]"
                   />
                 </div>
@@ -160,7 +160,7 @@ export function LoginPage() {
             <>
               <div className="space-y-1">
                 <p className="font-mono text-xs text-[#2563EB] dark:text-[#60A5FA]">
-                  NovaByte Ecosystem Portal
+                  CodaByte Ecosystem Portal
                 </p>
                 <h1 className="font-display text-2xl font-bold">Sign In to Workspace</h1>
                 <p className="text-xs text-[#526477] dark:text-[#A8B8CC]">
@@ -258,10 +258,10 @@ export function RegisterPage() {
 
   return (
     <div className="min-h-screen flex flex-col justify-center items-center px-4 py-12 bg-[#F5F8FC] dark:bg-[#071426] text-[#0B1D33] dark:text-white">
-      <SeoHead title="Request Portal Access — NovaByte Technologies" />
+      <SeoHead title="Request Portal Access — CodaByte Technologies" />
       <div className="w-full max-w-md space-y-6">
         <div className="flex items-center justify-between">
-          <Link to="/"><NovaByteLogo /></Link>
+          <Link to="/"><CodaByteLogo /></Link>
           <Link to="/login" className="text-xs font-medium text-[#2563EB] dark:text-[#60A5FA] hover:underline">
             Back to Sign In
           </Link>
@@ -409,7 +409,7 @@ export function AcceptInvitePage() {
     setSubmitting(true);
     try {
       const user = await acceptInvite({ token, fullName, password });
-      toast.success('Invitation accepted. Welcome to NovaByte.');
+      toast.success('Invitation accepted. Welcome to CodaByte.');
       navigate(getHomeRouteForRole(user.role), { replace: true });
     } catch (err: any) {
       setError(err.message);
@@ -420,9 +420,9 @@ export function AcceptInvitePage() {
 
   return (
     <div className="min-h-screen flex flex-col justify-center items-center px-4 py-12 bg-[#F5F8FC] dark:bg-[#071426] text-[#0B1D33] dark:text-white">
-      <SeoHead title="Accept Invitation — NovaByte Technologies" />
+      <SeoHead title="Accept Invitation — CodaByte Technologies" />
       <div className="w-full max-w-md space-y-6">
-        <Link to="/"><NovaByteLogo /></Link>
+        <Link to="/"><CodaByteLogo /></Link>
         <div className="p-7 sm:p-8 rounded-2xl border border-slate-200 dark:border-blue-500/20 bg-white dark:bg-[#0B1D33] space-y-5">
           <h1 className="font-display text-2xl font-bold">Accept Portal Invitation</h1>
           {error && !invite ? (
@@ -479,17 +479,17 @@ export function AcceptInvitePage() {
 export function ForgotPasswordPage() {
   return (
     <div className="min-h-screen flex flex-col justify-center items-center px-4 py-12 bg-[#F5F8FC] dark:bg-[#071426] text-[#0B1D33] dark:text-white">
-      <SeoHead title="Password Recovery — NovaByte Technologies" />
+      <SeoHead title="Password Recovery — CodaByte Technologies" />
       <div className="w-full max-w-md space-y-6">
-        <Link to="/"><NovaByteLogo /></Link>
+        <Link to="/"><CodaByteLogo /></Link>
         <div className="p-7 sm:p-8 rounded-2xl border border-slate-200 dark:border-blue-500/20 bg-white dark:bg-[#0B1D33] space-y-4">
           <KeyRound className="w-8 h-8 text-[#2563EB]" />
           <h1 className="font-display text-2xl font-bold">Account Credential Recovery</h1>
           <p className="text-sm text-[#526477] dark:text-[#A8B8CC] leading-relaxed">
-            For security governance, password resets for Investor, Developer, and Administrator accounts are verified directly by NovaByte platform administrators.
+            For security governance, password resets for Investor, Developer, and Administrator accounts are verified directly by CodaByte platform administrators.
           </p>
           <p className="text-xs text-[#526477] dark:text-[#A8B8CC]">
-            Contact <a href="mailto:contact.novabytetechinc@gmail.com" className="text-[#2563EB] hover:underline">contact.novabytetechinc@gmail.com</a> or your project administrator for an invitation reset link.
+            Contact <a href="mailto:contact.CodaBytetechinc@gmail.com" className="text-[#2563EB] hover:underline">contact.CodaBytetechinc@gmail.com</a> or your project administrator for an invitation reset link.
           </p>
           <Link to="/login" className="inline-block px-4 py-2 rounded-lg bg-[#2563EB] text-white text-xs font-semibold">
             Back to Sign In

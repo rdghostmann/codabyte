@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Code2, Cpu, Globe, GraduationCap, Layers, ShieldCheck, Terminal } from 'lucide-react';
 
-export function NovaByteLogo({ className = '', iconOnly = false }: { className?: string; iconOnly?: boolean }) {
+export function CodaByteLogo({ className = '', iconOnly = false }: { className?: string; iconOnly?: boolean }) {
   return (
     <span className={`inline-flex items-center gap-2.5 whitespace-nowrap shrink-0 ${className}`}>
       <svg
@@ -30,7 +30,7 @@ export function NovaByteLogo({ className = '', iconOnly = false }: { className?:
       </svg>
       {!iconOnly && (
         <span className="font-display text-lg font-bold tracking-tight text-[#0B1D33] dark:text-white whitespace-nowrap">
-          NovaByte
+          CodaByte
         </span>
       )}
     </span>
@@ -41,7 +41,7 @@ export function SafeMediaImage({
   src,
   alt,
   className = '',
-  fallbackTitle = 'NovaByte Engineering',
+  fallbackTitle = 'CodaByte Engineering',
 }: {
   src?: string | null;
   alt: string;
@@ -132,12 +132,12 @@ export function SeoHead({
     const ogTitle = document.querySelector('meta[property="og:title"]');
     if (ogTitle) ogTitle.setAttribute('content', title);
 
-    const existingScript = document.getElementById('novabyte-jsonld');
+    const existingScript = document.getElementById('CodaByte-jsonld');
     if (existingScript) existingScript.remove();
 
     if (jsonLd) {
       const script = document.createElement('script');
-      script.id = 'novabyte-jsonld';
+      script.id = 'CodaByte-jsonld';
       script.type = 'application/ld+json';
       script.textContent = JSON.stringify(jsonLd);
       document.head.appendChild(script);

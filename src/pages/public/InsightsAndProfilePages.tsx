@@ -19,7 +19,7 @@ export function TeamPage() {
 
   return (
     <PublicLayout>
-      <SeoHead title="Engineering Team — NovaByte Technologies" description="Meet the software architects, Python engineers, and cybersecurity specialists at NovaByte Technologies." />
+      <SeoHead title="Engineering Team — CodaByte Technologies" description="Meet the software architects, Python engineers, and cybersecurity specialists at CodaByte Technologies." />
       <section className="py-16 lg:py-20 bg-white dark:bg-[#071426]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="max-w-2xl space-y-2">
@@ -105,7 +105,7 @@ export function DeveloperPublicProfilePage() {
   return (
     <PublicLayout>
       <SeoHead
-        title={profile ? `${profile.full_name} — NovaByte Developer` : 'Developer Profile'}
+        title={profile ? `${profile.full_name} — CodaByte Developer` : 'Developer Profile'}
         description={profile?.short_bio}
       />
       <section className="py-16 lg:py-20 bg-white dark:bg-[#071426]">
@@ -272,10 +272,10 @@ export function DeveloperPublicProfilePage() {
                 )}
               </div>
 
-              {/* Associated Official NovaByte Projects */}
+              {/* Associated Official CodaByte Projects */}
               {data && data.officialProjects.length > 0 && (
                 <div className="pt-8 border-t border-slate-200 dark:border-blue-500/15 space-y-4">
-                  <h2 className="font-display text-xl font-bold">NovaByte Platform Contributions</h2>
+                  <h2 className="font-display text-xl font-bold">CodaByte Platform Contributions</h2>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     {data.officialProjects.map((op) => (
                       <Link key={op.id} to={`/projects/${op.slug}`} className="p-5 rounded-xl border border-slate-200 dark:border-blue-500/15 hover:border-[#2563EB]">
@@ -318,7 +318,7 @@ export function InsightsPage() {
 
   return (
     <PublicLayout>
-      <SeoHead title="Insights & Technical Articles — NovaByte Technologies" description="Engineering deep dives on software architecture, cybersecurity, Python automation, and developer education." />
+      <SeoHead title="Insights & Technical Articles — CodaByte Technologies" description="Engineering deep dives on software architecture, cybersecurity, Python automation, and developer education." />
       <section className="py-16 lg:py-20 bg-white dark:bg-[#071426]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
@@ -430,7 +430,7 @@ export function InsightDetailPage() {
   return (
     <PublicLayout>
       <SeoHead
-        title={post ? `${post.seo_title || post.title}` : 'Article — NovaByte'}
+        title={post ? `${post.seo_title || post.title}` : 'Article — CodaByte'}
         description={post?.seo_description || post?.excerpt}
         jsonLd={
           post

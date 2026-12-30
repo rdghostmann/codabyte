@@ -72,7 +72,7 @@ export function ContactInquiryForm({ defaultService = 'Web Development' }: { def
           Inquiry Received
         </h3>
         <p className="text-sm text-[#526477] dark:text-[#A8B8CC] max-w-md mx-auto">
-          Thank you for reaching out to NovaByte Technologies. An engineering lead will review your brief and follow up via email or WhatsApp.
+          Thank you for reaching out to CodaByte Technologies. An engineering lead will review your brief and follow up via email or WhatsApp.
         </p>
         <button
           type="button"

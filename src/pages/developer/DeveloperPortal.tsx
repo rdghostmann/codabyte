@@ -37,7 +37,7 @@ export function DeveloperDashboardPage() {
         <div>
           <h1 className="font-display text-2xl sm:text-3xl font-bold">Engineering Workspace</h1>
           <p className="text-xs text-[#526477] dark:text-[#A8B8CC] mt-1">
-            Manage assigned NovaByte projects, submit deliverables, and curate your independent developer portfolio.
+            Manage assigned CodaByte projects, submit deliverables, and curate your independent developer portfolio.
           </p>
         </div>
 
@@ -58,7 +58,7 @@ export function DeveloperDashboardPage() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
           <div className="p-6 rounded-xl border border-slate-200 dark:border-blue-500/20 bg-white dark:bg-[#0B1D33] space-y-4">
             <div className="flex items-center justify-between">
-              <h2 className="font-display text-base font-bold">Assigned NovaByte Projects</h2>
+              <h2 className="font-display text-base font-bold">Assigned CodaByte Projects</h2>
               <Link to="/developer/projects" className="text-xs text-[#2563EB] hover:underline">View All</Link>
             </div>
             {(data?.projects || []).length === 0 ? (
@@ -120,7 +120,7 @@ export function DeveloperProjectsPage() {
         <h1 className="font-display text-2xl font-bold">Assigned &amp; Accessible Projects</h1>
         {projects.length === 0 ? (
           <div className="p-8 rounded-xl border border-slate-200 dark:border-blue-500/20 bg-white dark:bg-[#0B1D33] text-xs text-[#526477] dark:text-[#A8B8CC]">
-            You have no assigned projects yet. An administrator can assign you to NovaByte projects.
+            You have no assigned projects yet. An administrator can assign you to CodaByte projects.
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -294,7 +294,7 @@ export function DeveloperPortfolioListPage() {
           <div>
             <h1 className="font-display text-2xl font-bold">Personal Portfolio Manager</h1>
             <p className="text-xs text-[#526477] dark:text-[#A8B8CC]">
-              Entries linked to official NovaByte projects require administrator moderation before public display.
+              Entries linked to official CodaByte projects require administrator moderation before public display.
             </p>
           </div>
           {profile?.username && (
@@ -469,7 +469,7 @@ export function DeveloperPortfolioEditorPage() {
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div>
-            <label className="block mb-1 font-medium">Official NovaByte Project Link (Optional)</label>
+            <label className="block mb-1 font-medium">Official CodaByte Project Link (Optional)</label>
             <select value={officialProjectId} onChange={(e) => setOfficialProjectId(e.target.value)} className="w-full px-3 py-2 rounded-lg border border-slate-200 dark:border-blue-500/20 bg-[#F5F8FC] dark:bg-[#071426]">
               <option value="">Independent Personal Project</option>
               {officialProjects.map((op) => (
@@ -617,7 +617,7 @@ export function DeveloperProfileEditorPage() {
 
           <label className="inline-flex items-center gap-2 pt-2">
             <input type="checkbox" checked={Boolean(form.public_visible)} onChange={(e) => setForm({ ...form, public_visible: e.target.checked })} />
-            Make my profile visible on NovaByte Team &amp; Public Developer Directory
+            Make my profile visible on CodaByte Team &amp; Public Developer Directory
           </label>
 
           <div>

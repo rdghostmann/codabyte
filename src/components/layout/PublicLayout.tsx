@@ -4,7 +4,7 @@ import { Menu, Moon, Sun, X, ArrowUpRight } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
 import { useTheme } from '../../context/ThemeContext';
 import { useAuth, getHomeRouteForRole } from '../../context/AuthContext';
-import { NovaByteLogo } from '../shared/Common';
+import { CodaByteLogo } from '../shared/Common';
 import type { SiteSettings } from '../../types';
 
 interface PublicLayoutProps {
@@ -40,7 +40,7 @@ export function PublicLayout({ children, settings }: PublicLayoutProps) {
     }
   };
 
-  const email = settings?.email || 'contact.novabytetechinc@gmail.com';
+  const email = settings?.email || 'contact.CodaBytetechinc@gmail.com';
   const whatsappClean = (settings?.whatsapp || '+2347044653542').replace(/[^0-9]/g, '');
 
   return (
@@ -48,7 +48,7 @@ export function PublicLayout({ children, settings }: PublicLayoutProps) {
       <header className="sticky top-0 z-40 border-b border-slate-200/80 dark:border-blue-500/15 bg-white/90 dark:bg-[#071426]/90 backdrop-blur-md">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-8">
           <Link to="/" className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#2563EB] rounded-md">
-            <NovaByteLogo />
+            <CodaByteLogo />
           </Link>
 
           <nav className="hidden lg:flex items-center gap-7" aria-label="Primary Navigation">
@@ -160,7 +160,7 @@ export function PublicLayout({ children, settings }: PublicLayoutProps) {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
             <div className="space-y-4">
-              <NovaByteLogo />
+              <CodaByteLogo />
               <p className="text-sm text-[#526477] dark:text-[#A8B8CC] leading-relaxed max-w-xs">
                 {settings?.positioning ||
                   'We build, secure, and teach powerful digital solutions for individuals, startups, and growing businesses.'}
@@ -176,7 +176,7 @@ export function PublicLayout({ children, settings }: PublicLayoutProps) {
               </h3>
               <ul className="space-y-2.5 text-sm text-[#526477] dark:text-[#A8B8CC]">
                 <li><Link to="/" className="hover:text-[#2563EB] dark:hover:text-white transition-colors">Home</Link></li>
-                <li><Link to="/about" className="hover:text-[#2563EB] dark:hover:text-white transition-colors">About NovaByte</Link></li>
+                <li><Link to="/about" className="hover:text-[#2563EB] dark:hover:text-white transition-colors">About CodaByte</Link></li>
                 <li><Link to="/projects" className="hover:text-[#2563EB] dark:hover:text-white transition-colors">Selected Work</Link></li>
                 <li><Link to="/team" className="hover:text-[#2563EB] dark:hover:text-white transition-colors">Engineering Team</Link></li>
                 <li><Link to="/insights" className="hover:text-[#2563EB] dark:hover:text-white transition-colors">Insights &amp; Articles</Link></li>
@@ -230,7 +230,7 @@ export function PublicLayout({ children, settings }: PublicLayoutProps) {
           </div>
 
           <div className="mt-12 pt-6 border-t border-slate-200 dark:border-blue-500/15 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#526477] dark:text-[#A8B8CC]">
-            <p>&copy; {new Date().getFullYear()} NovaByte Technologies. All rights reserved.</p>
+            <p>&copy; {new Date().getFullYear()} CodaByte Technologies. All rights reserved.</p>
             <div className="flex items-center gap-6">
               <Link to="/privacy" className="hover:text-[#0B1D33] dark:hover:text-white transition-colors">Privacy Policy</Link>
               <Link to="/terms" className="hover:text-[#0B1D33] dark:hover:text-white transition-colors">Terms of Service</Link>

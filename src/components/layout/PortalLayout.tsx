@@ -29,7 +29,7 @@ import {
 } from 'lucide-react';
 import { useAuth } from '../../context/AuthContext';
 import { useTheme } from '../../context/ThemeContext';
-import { NovaByteLogo } from '../shared/Common';
+import { CodaByteLogo } from '../shared/Common';
 import type { NotificationItem } from '../../types';
 
 interface PortalLayoutProps {
@@ -38,7 +38,7 @@ interface PortalLayoutProps {
   actions?: React.ReactNode;
 }
 
-const SIDEBAR_COLLAPSE_KEY = 'novabyte-sidebar-collapsed';
+const SIDEBAR_COLLAPSE_KEY = 'CodaByte-sidebar-collapsed';
 
 export function PortalLayout({ children, breadcrumbs = [], actions }: PortalLayoutProps) {
   const { user, logout, apiFetch, unreadNotifications, setUnreadNotifications } = useAuth();
@@ -174,12 +174,12 @@ export function PortalLayout({ children, breadcrumbs = [], actions }: PortalLayo
             collapsed ? 'px-5 lg:px-0 lg:justify-center' : 'px-5 justify-between'
           }`}
         >
-          <Link to="/" title="NovaByte Technologies" className="focus-visible:outline-none">
+          <Link to="/" title="CodaByte Technologies" className="focus-visible:outline-none">
             <span className="lg:hidden">
-              <NovaByteLogo />
+              <CodaByteLogo />
             </span>
             <span className="hidden lg:inline-flex">
-              <NovaByteLogo iconOnly={collapsed} />
+              <CodaByteLogo iconOnly={collapsed} />
             </span>
           </Link>
           <button

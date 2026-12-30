@@ -104,7 +104,7 @@ export function InvestorProjectsPage() {
         <h1 className="font-display text-2xl font-bold">Authorized Project Directory</h1>
         {projects.length === 0 ? (
           <div className="p-10 rounded-xl border border-slate-200 dark:border-blue-500/20 bg-white dark:bg-[#0B1D33] text-center text-sm text-[#526477] dark:text-[#A8B8CC]">
-            No projects are currently assigned to your investor profile. Contact your NovaByte administrator for project access.
+            No projects are currently assigned to your investor profile. Contact your CodaByte administrator for project access.
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

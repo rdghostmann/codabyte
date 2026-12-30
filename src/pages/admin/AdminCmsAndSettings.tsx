@@ -18,7 +18,7 @@ export function AdminBlogPage() {
   const [excerpt, setExcerpt] = useState('');
   const [content, setContent] = useState('');
   const [categorySlug, setCategorySlug] = useState('software-architecture');
-  const [authorName, setAuthorName] = useState('NovaByte Engineering');
+  const [authorName, setAuthorName] = useState('CodaByte Engineering');
   const [status, setStatus] = useState<'Draft' | 'Scheduled' | 'Published' | 'Archived'>('Published');
   const [coverImage, setCoverImage] = useState('/src/assets/images/insight_security_1795685839322.jpg');
   const [tags, setTags] = useState('Engineering, Architecture');
@@ -146,9 +146,9 @@ export function AdminBlogPage() {
               {[
                 { label: 'H2 Heading', snippet: '## Section Heading' },
                 { label: 'Bullet List', snippet: '- Key point one\n- Key point two' },
-                { label: 'Code Block', snippet: '```python\nprint("NovaByte Automation")\n```' },
+                { label: 'Code Block', snippet: '```python\nprint("CodaByte Automation")\n```' },
                 { label: 'Quote', snippet: '> Engineering clarity comes before optimization.' },
-                { label: 'Link', snippet: '[NovaByte Services](/#services)' },
+                { label: 'Link', snippet: '[CodaByte Services](/#services)' },
               ].map((btn) => (
                 <button
                   key={btn.label}

@@ -120,7 +120,7 @@ export function HomePage() {
 
   const faqs = [
     {
-      q: 'What services does NovaByte Technologies provide?',
+      q: 'What services does CodaByte Technologies provide?',
       a: 'We specialize in four core areas: full-stack Web Development, Python Development & Workflow Automation, Cybersecurity Solutions, and practical Technology Training & Mentorship.',
     },
     {
@@ -150,14 +150,14 @@ export function HomePage() {
   return (
     <PublicLayout settings={settings}>
       <SeoHead
-        title={settings?.seo_title || 'NovaByte Technologies — Build. Secure. Innovate. Empower.'}
+        title={settings?.seo_title || 'CodaByte Technologies — Build. Secure. Innovate. Empower.'}
         description={settings?.seo_description || settings?.positioning}
         jsonLd={{
           '@context': 'https://schema.org',
           '@type': 'Organization',
-          name: 'NovaByte Technologies',
+          name: 'CodaByte Technologies',
           description: settings?.positioning,
-          email: settings?.email || 'contact.novabytetechinc@gmail.com',
+          email: settings?.email || 'contact.CodaBytetechinc@gmail.com',
         }}
       />
 
@@ -227,9 +227,9 @@ export function HomePage() {
               <div className="w-full rounded-2xl overflow-hidden border border-slate-200 dark:border-blue-500/20 bg-[#0B1D33] relative min-h-[340px] lg:min-h-[440px]">
                 <SafeMediaImage
                   src="/src/assets/images/hero_architecture_1795685835340.jpg"
-                  alt="NovaByte Technologies software engineering and cybersecurity architecture"
+                  alt="CodaByte Technologies software engineering and cybersecurity architecture"
                   className="w-full h-full object-cover"
-                  fallbackTitle="NovaByte Architecture"
+                  fallbackTitle="CodaByte Architecture"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#071426]/85 via-transparent to-transparent" />
                 <div className="absolute bottom-5 left-5 right-5 flex flex-wrap items-center justify-between gap-3 text-xs text-white/90">
@@ -256,9 +256,9 @@ export function HomePage() {
               <div className="h-full min-h-[300px] rounded-2xl overflow-hidden border border-slate-200 dark:border-blue-500/20">
                 <SafeMediaImage
                   src="/src/assets/images/about_engineering_1795685836444.jpg"
-                  alt="NovaByte engineering collaboration workspace"
+                  alt="CodaByte engineering collaboration workspace"
                   className="w-full h-full object-cover"
-                  fallbackTitle="NovaByte Engineering Studio"
+                  fallbackTitle="CodaByte Engineering Studio"
                 />
               </div>
             </div>
@@ -266,7 +266,7 @@ export function HomePage() {
             <div className="lg:col-span-7 flex flex-col justify-center space-y-6">
               <div>
                 <p className="font-mono text-xs text-[#2563EB] dark:text-[#60A5FA] mb-2">
-                  About NovaByte Technologies
+                  About CodaByte Technologies
                 </p>
                 <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#0B1D33] dark:text-white" style={{ textWrap: 'balance' }}>
                   Technology Built Around Your Ambition.
@@ -275,7 +275,7 @@ export function HomePage() {
 
               <p className="text-base text-[#526477] dark:text-[#A8B8CC] leading-relaxed">
                 {settings?.description ||
-                  'NovaByte Technologies partners with individuals, startups, and growing businesses to design dependable digital products, automate manual workflows, strengthen security posture, and equip emerging engineers with real-world capability.'}
+                  'CodaByte Technologies partners with individuals, startups, and growing businesses to design dependable digital products, automate manual workflows, strengthen security posture, and equip emerging engineers with real-world capability.'}
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-4 border-t border-slate-200 dark:border-blue-500/15">
@@ -369,13 +369,13 @@ export function HomePage() {
         </div>
       </section>
 
-      {/* E. WHY CHOOSE NOVABYTE */}
+      {/* E. WHY CHOOSE CodaByte */}
       <section className="py-20 lg:py-24 border-b border-slate-200/80 dark:border-blue-500/15 bg-[#F5F8FC] dark:bg-[#0B1D33]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl mb-12">
             <p className="font-mono text-xs text-[#2563EB] dark:text-[#60A5FA] mb-2">Engineering Standards</p>
             <h2 className="font-display text-3xl sm:text-4xl font-bold tracking-tight text-[#0B1D33] dark:text-white" style={{ textWrap: 'balance' }}>
-              Why Businesses Choose NovaByte.
+              Why Businesses Choose CodaByte.
             </h2>
           </div>
 
@@ -758,7 +758,7 @@ export function HomePage() {
             Have an Idea? Let&apos;s Engineer It.
           </h2>
           <p className="text-base text-[#A8B8CC] max-w-2xl mx-auto leading-relaxed">
-            Whether you need a powerful digital platform, intelligent automation, professional training, or stronger cybersecurity, NovaByte is ready to help.
+            Whether you need a powerful digital platform, intelligent automation, professional training, or stronger cybersecurity, CodaByte is ready to help.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
             <a
@@ -834,17 +834,17 @@ export function HomePage() {
                 </h2>
               </div>
               <p className="text-sm sm:text-base text-[#526477] dark:text-[#A8B8CC] leading-relaxed">
-                Share your goals, technical requirements, or training needs. Inquiries are stored securely and reviewed directly by the NovaByte engineering team.
+                Share your goals, technical requirements, or training needs. Inquiries are stored securely and reviewed directly by the CodaByte engineering team.
               </p>
 
               <div className="space-y-4 pt-4 border-t border-slate-200 dark:border-blue-500/15 text-sm">
                 <div>
                   <p className="text-xs text-[#526477] dark:text-[#A8B8CC]">Email</p>
                   <a
-                    href={`mailto:${settings?.email || 'contact.novabytetechinc@gmail.com'}`}
+                    href={`mailto:${settings?.email || 'contact.CodaBytetechinc@gmail.com'}`}
                     className="font-medium text-[#0B1D33] dark:text-white hover:text-[#2563EB]"
                   >
-                    {settings?.email || 'contact.novabytetechinc@gmail.com'}
+                    {settings?.email || 'contact.CodaBytetechinc@gmail.com'}
                   </a>
                 </div>
                 <div>
